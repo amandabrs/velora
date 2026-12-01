@@ -78,6 +78,8 @@ Usei os atributos `required`, `type="email"` e limites de caracteres no HTML. A 
 
 Escolhi o **roxo** como cor principal para destacar botões, links importantes e o carrossel. Combinei fundos claros com textos escuros para facilitar a leitura. No modo escuro, utilizei fundos em tons profundos de roxo e textos claros.
 
+Voltei a usar um **gradiente roxo** nos destaques da página. Também acrescentei efeitos leves quando passo o mouse sobre botões, cartões, chamados e imagens. Esses movimentos foram feitos apenas com CSS (`:hover`, `transform` e `transition`) e ficam desativados para quem prefere reduzir animações.
+
 Algumas cores definidas no CSS:
 
 | Uso | Tema claro | Tema escuro |
